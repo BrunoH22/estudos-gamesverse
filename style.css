@@ -1,0 +1,12 @@
+.search{
+    background-color: aqua;
+    padding: 3rem; 
+}
+
+.search input{
+    padding: 0.6rem 1rem;
+    border-radius: 20px;
+    border:none;
+    outline:none;
+    width: 200px;
+}
